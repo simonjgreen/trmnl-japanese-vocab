@@ -7,7 +7,7 @@ requires-python = ">=3.12"
 license = { file = "LICENSE" }
 authors = [{ name = "Simon Green" }]
 dependencies = [
-  "PyYAML>=6.0.3",
+  "PyYAML>=6.0.4",
   "jsonschema>=4.26.0",
   # A transitive dependency of jsonschema, but imported directly by
   # kotoba.validation to build the local $ref registry. Declared so that a
